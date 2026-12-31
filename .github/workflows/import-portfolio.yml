@@ -1,0 +1,25 @@
+name: Import verified GameHub snapshot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-portfolio.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'Mabter/gamehub'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand verified source tree
+        run: |
+          test -f portfolio.zip || exit 0
+          echo '5ca62b4b4f2205aa294fb21912b068acf21018eace4458e1e869738e241435ad  portfolio.zip' | sha256sum -c -
+          unzip -o portfolio.zip
+          git rm portfolio.zip gamehub.zip
+          git add README.md MAIL.md Dockerfile render.yaml backend frontend docs start.py requirements-local.txt .gitignore
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish GameHub sources, demo catalog, screenshots and launcher'
+          git push origin HEAD:main
