@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+*.sqlite3*
+__pycache__/
+.env
+legacy/
+*.log
+*.tgz
+
+.deps/
+.build/
+backend/media/covers/
+backend/staticfiles/

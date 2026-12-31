@@ -1,0 +1,7 @@
+Django>=6.0,<6.2
+Pillow>=11
+djangorestframework
+djangorestframework-simplejwt
+channels-redis
+psycopg[binary]
+daphne

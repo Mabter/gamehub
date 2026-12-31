@@ -1,0 +1,44 @@
+[
+  {
+    "id": 7,
+    "title": "The Last Shore",
+    "genre": "Приключения",
+    "genreId": 4,
+    "price": "12.00",
+    "date": "2026-12-17",
+    "description": "С маяка на другом берегу снова пришёл сигнал. Соберите лодку и выясните, кто зажигает свет на заброшенном острове.",
+    "cover": "/assets/cover-7.jpg",
+    "score": 4.0,
+    "votes": 1,
+    "status": "",
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "title": "Ashen Mask",
+    "genre": "RPG",
+    "genreId": 1,
+    "price": "19.99",
+    "date": "2026-12-16",
+    "description": "Ищите осколки древней маски в подземном городе. Каждый найденный фрагмент меняет способности героя.",
+    "cover": "/assets/cover-3.jpg",
+    "score": 3.0,
+    "votes": 2,
+    "status": "",
+    "favorite": false
+  },
+  {
+    "id": 1,
+    "title": "Blue Valley",
+    "genre": "Исследование",
+    "genreId": 1,
+    "price": "9.90",
+    "date": "2026-12-09",
+    "description": "Пройдите вдоль реки до северного перевала. На закате в долине появляются тропы, которых нет на карте.",
+    "cover": "/assets/cover-1.jpg",
+    "score": 5.0,
+    "votes": 1,
+    "status": "",
+    "favorite": false
+  }
+]
